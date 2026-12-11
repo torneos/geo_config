@@ -1,0 +1,12 @@
+# Advertising
+geosite:category-ads
+geosite:category-ads-all
+
+# Telemetry
+geosite:win-spy
+geosite:category-telemetry
+geosite:category-ads-and-telemetry
+
+# Torrent trackers
+geosite:category-public-tracker
+geosite:category-pt

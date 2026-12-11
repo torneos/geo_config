@@ -20,6 +20,13 @@ proxy-groups:
     proxies:
     # LEAVE THIS LINE!
 rules:
+  - "GEOSITE,category-ads,REJECT"
+  - "GEOSITE,category-ads-all,REJECT"
+  - "GEOSITE,win-spy,REJECT"
+  - "GEOSITE,category-telemetry,REJECT"
+  - "GEOSITE,category-ads-and-telemetry,REJECT"
+  - "GEOSITE,category-public-tracker,REJECT"
+  - "GEOSITE,category-pt,REJECT"
   - "GEOSITE,youtube,PROXY"
   - "GEOSITE,telegram,PROXY"
   - "GEOSITE,discord,PROXY"

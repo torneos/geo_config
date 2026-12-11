@@ -14,7 +14,15 @@
   "DomainStrategy": "IPIfNonMatch",
   "FakeDNS": "false",
   "UseChunkFiles": "false",
-  "BlockSites": [],
+  "BlockSites": [
+    "geosite:category-ads",
+    "geosite:category-ads-all",
+    "geosite:win-spy",
+    "geosite:category-telemetry",
+    "geosite:category-ads-and-telemetry",
+    "geosite:category-public-tracker",
+    "geosite:category-pt"
+  ],
   "BlockIp": [],
   "ProxySites": [
     "geosite:youtube",
@@ -76,5 +84,5 @@
     "geoip:private",
     "geoip:ru"
   ],
-  "LastUpdated": "1796968620"
+  "LastUpdated": "1796969252"
 }
