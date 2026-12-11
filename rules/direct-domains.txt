@@ -1,0 +1,43 @@
+# Private
+geosite:private
+
+# Russia
+geosite:category-ru
+geosite:tld-ru
+geosite:category-bank-ru
+geosite:category-gov-ru
+geosite:category-ecommerce-ru
+geosite:category-retail-ru
+geosite:category-medicine-ru
+geosite:category-education-ru
+
+# Russian services
+geosite:vk
+geosite:mailru-group
+geosite:yandex
+geosite:ozon
+geosite:wildberries
+geosite:avito
+max.ru
+
+# Russian TLD
+.ru
+.su
+.рф
+
+# Games
+geosite:blizzard
+geosite:activision-blizzard
+geosite:steam
+geosite:riot
+geosite:epicgames
+geosite:escapefromtarkov
+geosite:faceit
+battle.net
+blz-contentstack.com
+
+# Other
+geosite:twitch
+geosite:microsoft
+geosite:apple
+geosite:pinterest

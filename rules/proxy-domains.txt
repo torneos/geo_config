@@ -1,0 +1,20 @@
+# Services
+geosite:youtube
+geosite:telegram
+geosite:discord
+geosite:openai
+geosite:github
+geosite:google-play
+geosite:instagram
+geosite:facebook
+geosite:twitter
+geosite:signal
+geosite:category-media-ru-blocked
+
+# IP check
+geosite:category-ip-geo-detect
+2ip.ru
+ifconfig.me
+ipify.org
+ip.sb
+checkip.amazonaws.com

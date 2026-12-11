@@ -1,0 +1,75 @@
+mode: rule
+allow-lan: false
+log-level: warning
+geodata-mode: true
+geo-auto-update: true
+geo-update-interval: 24
+geox-url:
+  geoip: "https://raw.githubusercontent.com/torneos/geo_config/main/release/GEO/036b153ab6be8fcfe2094bd7/geoip.dat"
+  geosite: "https://raw.githubusercontent.com/torneos/geo_config/main/release/GEO/036b153ab6be8fcfe2094bd7/geosite.dat"
+dns:
+  enable: true
+  enhanced-mode: redir-host
+  nameserver: ["https://8.8.8.8/dns-query"]
+  direct-nameserver: ["https://77.88.8.8/dns-query"]
+  proxy-server-nameserver: ["https://77.88.8.8/dns-query"]
+proxies: # LEAVE THIS LINE!
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+    # LEAVE THIS LINE!
+rules:
+  - "GEOSITE,youtube,PROXY"
+  - "GEOSITE,telegram,PROXY"
+  - "GEOSITE,discord,PROXY"
+  - "GEOSITE,openai,PROXY"
+  - "GEOSITE,github,PROXY"
+  - "GEOSITE,google-play,PROXY"
+  - "GEOSITE,instagram,PROXY"
+  - "GEOSITE,facebook,PROXY"
+  - "GEOSITE,twitter,PROXY"
+  - "GEOSITE,signal,PROXY"
+  - "GEOSITE,category-media-ru-blocked,PROXY"
+  - "GEOSITE,category-ip-geo-detect,PROXY"
+  - "DOMAIN-SUFFIX,2ip.ru,PROXY"
+  - "DOMAIN-SUFFIX,ifconfig.me,PROXY"
+  - "DOMAIN-SUFFIX,ipify.org,PROXY"
+  - "DOMAIN-SUFFIX,ip.sb,PROXY"
+  - "DOMAIN-SUFFIX,checkip.amazonaws.com,PROXY"
+  - "GEOIP,telegram,PROXY"
+  - "GEOSITE,private,DIRECT"
+  - "GEOSITE,category-ru,DIRECT"
+  - "GEOSITE,tld-ru,DIRECT"
+  - "GEOSITE,category-bank-ru,DIRECT"
+  - "GEOSITE,category-gov-ru,DIRECT"
+  - "GEOSITE,category-ecommerce-ru,DIRECT"
+  - "GEOSITE,category-retail-ru,DIRECT"
+  - "GEOSITE,category-medicine-ru,DIRECT"
+  - "GEOSITE,category-education-ru,DIRECT"
+  - "GEOSITE,vk,DIRECT"
+  - "GEOSITE,mailru-group,DIRECT"
+  - "GEOSITE,yandex,DIRECT"
+  - "GEOSITE,ozon,DIRECT"
+  - "GEOSITE,wildberries,DIRECT"
+  - "GEOSITE,avito,DIRECT"
+  - "DOMAIN-SUFFIX,max.ru,DIRECT"
+  - "DOMAIN-SUFFIX,ru,DIRECT"
+  - "DOMAIN-SUFFIX,su,DIRECT"
+  - "DOMAIN-SUFFIX,xn--p1ai,DIRECT"
+  - "GEOSITE,blizzard,DIRECT"
+  - "GEOSITE,activision-blizzard,DIRECT"
+  - "GEOSITE,steam,DIRECT"
+  - "GEOSITE,riot,DIRECT"
+  - "GEOSITE,epicgames,DIRECT"
+  - "GEOSITE,escapefromtarkov,DIRECT"
+  - "GEOSITE,faceit,DIRECT"
+  - "DOMAIN-SUFFIX,battle.net,DIRECT"
+  - "DOMAIN-SUFFIX,blz-contentstack.com,DIRECT"
+  - "GEOSITE,twitch,DIRECT"
+  - "GEOSITE,microsoft,DIRECT"
+  - "GEOSITE,apple,DIRECT"
+  - "GEOSITE,pinterest,DIRECT"
+  - "GEOIP,private,DIRECT"
+  - "GEOIP,ru,DIRECT"
+  - "MATCH,PROXY"
